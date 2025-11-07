@@ -117,6 +117,12 @@ challenge = 'thirty days of python'
 print(challenge.find('y'))  # 5
 print(challenge.find('th')) # 0
 
+# find(): Returns the index of last occurrence of substring
+
+challenge = 'thirty days of python'
+print(challenge.rfind('y'))  # 16
+print(challenge.rfind('th')) # 17
+
 # format()	formats string into nicer output    
 first_name = 'Asabeneh'
 last_name = 'Yetayeh'

@@ -305,8 +305,8 @@ print(challenge.find('th')) # 0
 * rfind(): Returns the highest index of the first occurrence of a substring, if not found returns -1
 ```py
 challenge = 'thirty days of python'
-print(challenge.find('y'))  # 5
-print(challenge.find('th')) # 1
+print(challenge.rfind('y'))  # 16
+print(challenge.rfind('th')) # 17
 ```
 * format():	formats string into a nicer output    
     More about string formating check this [link](https://www.programiz.com/python-programming/methods/string/format)
