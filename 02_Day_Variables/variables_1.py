@@ -9,7 +9,7 @@ year =2026
 is_married = "No"
 is_true = "Yes"
 is_light_on ="True"
-hobby height weight = "drawing" , "152" , "50.5"
+hobby, height, weight = "drawing" , 152 , 50.5
 print(type("hobby"))
 print(type("height"))
 print(type("weight"))
@@ -17,10 +17,10 @@ print(len(firstname))
 print((len(firstname))==(len(lastname)))
 num_one = 5
 num_two = 4
-var_total = sum(num_one,num_two)
-var_diff = diff(num_one,num_two)
-var_prod = prod(num_one,num_two)
-var_div = div(num_one/num_two)
+var_total = (num_one+num_two)
+var_diff = (num_one-num_two)
+var_prod = (num_one*num_two)
+var_div = (num_one/num_two)
 var_rem = (num_one % num_two)
 var_exp = (num_one ** num_two)
 var_floor = (num_one // num_two)
